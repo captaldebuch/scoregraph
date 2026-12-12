@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software when using ScoreGraph in research."
+title: "ScoreGraph: preservation-aware MusicXML score graphs for MELODY"
+type: software
+version: 0.2.0
+date-released: 2026-12-12
+license: MIT
+repository-code: "https://github.com/captaldebuch/scoregraph"
+authors:
+  - family-names: Fresquet
+    given-names: Xavier
+    orcid: "https://orcid.org/0000-0001-8362-9485"
+    affiliation: "Sorbonne Abu Dhabi for Innovation and Research Institute"
+keywords:
+  - MusicXML
+  - symbolic music
+  - musicology
+  - score graphs
+  - MELODY

@@ -1,0 +1,209 @@
+{
+  "selection": "First 10 lexicographically sorted MusicXML/MXL paths in each local OpenScore quartet and ASAP collection; first 6 available DCML Mozart movement IDs in lexical order. Convenience sample, not a random benchmark. No corpus payloads redistributed.",
+  "records": [
+    {
+      "id": "OpenScore-01",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Andr\u00e9e,_Elfrida/String_Quartet_in_A_major/sq7313978.mxl",
+      "sha256": "1b2a1671dfd441c2ed97ab6f06bf75921c357a2f9e4d7d889e2f5eee7ba434cb"
+    },
+    {
+      "id": "OpenScore-02",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Arriaga,_Juan_Cris\u00f3stomo_de/String_Quartet_No.1_in_D_minor/sq13744399.mxl",
+      "sha256": "e419ac1c3af51cd7b74b09f1bc89e09aba16565bdcf237f11eb583a9b5378d49"
+    },
+    {
+      "id": "OpenScore-03",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Arriaga,_Juan_Cris\u00f3stomo_de/String_Quartet_No.2_in_A_major/sq34038344.mxl",
+      "sha256": "c0da4910d9a306794b2dbfaf3026209ea789bb1c8245f52557194035e023beeb"
+    },
+    {
+      "id": "OpenScore-04",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Arriaga,_Juan_Cris\u00f3stomo_de/String_Quartet_No.3_in_E-flat_Major/sq7383977.mxl",
+      "sha256": "409ce0e48a481f657540d7fa835fed8004afd2f62665fe52101899ee5d213bc8"
+    },
+    {
+      "id": "OpenScore-05",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Bart\u00f3k,_B\u00e9la/String_Quartet_No.1,_Op.7_(Sz.40)/sq7295726.mxl",
+      "sha256": "d1ab452b10100efc2422aba8693b04570836cbbed7a1840a0bf67b506b32e1f2"
+    },
+    {
+      "id": "OpenScore-06",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Bart\u00f3k,_B\u00e9la/String_Quartet_No.2,_Op.17_(Sz.67)/sq8741475.mxl",
+      "sha256": "b34d20daf71133844fa87fc105416a5e80bebea8c776a112ac76111bc4b29126"
+    },
+    {
+      "id": "OpenScore-07",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Beach,_Amy/String_Quartet,_Op._89/sq14387632.mxl",
+      "sha256": "456c26bff2c631d73e6722480e813dd6716d7fb9671ae48041af33f4b3d649f3"
+    },
+    {
+      "id": "OpenScore-08",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Beethoven,_Ludwig_van/Grosse_Fuge_in_B-flat_major,_Op.133/sq10502527.mxl",
+      "sha256": "58900655a378de388b3a485d76def87a097c9a63aa94cc00bb8d9a8b62a42862"
+    },
+    {
+      "id": "OpenScore-09",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.1,_Op.18_No.1/sq8071278.mxl",
+      "sha256": "4d826dc1397e8346e164be0b4492ede834b6827fb2c087e601a247bde0ea17ac"
+    },
+    {
+      "id": "OpenScore-10",
+      "collection": "OpenScore",
+      "input": "DATA/EXTERNAL_DATASETS/openscore_string_quartets/scores/Beethoven,_Ludwig_van/String_Quartet_No.12,_Op.127/sq10527526.mxl",
+      "sha256": "edd72933bd43e89ce9aa8ebf396118253f82714b55a5065337946c536db3ab94"
+    },
+    {
+      "id": "ASAP-01",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_846/xml_score.musicxml",
+      "sha256": "08bdd3ece9d84a5ec02baa53b8b86b5ef1369be0c9ef17a38c28951d6c7dc56d"
+    },
+    {
+      "id": "ASAP-02",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_848/xml_score.musicxml",
+      "sha256": "124839f43d92171e69547eaafc7af636ac7b558a1fe7f0d416057d2680905e94"
+    },
+    {
+      "id": "ASAP-03",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_854/xml_score.musicxml",
+      "sha256": "9429399ab49c0c0f5881aef4f360af18d050b36af7c5a94b1d155d724ae6367d"
+    },
+    {
+      "id": "ASAP-04",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_856/xml_score.musicxml",
+      "sha256": "8f32ed965e328ef3a3e7debdeb7c8155bfb5de251b518db46ffcd8b8601112f8"
+    },
+    {
+      "id": "ASAP-05",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_857/xml_score.musicxml",
+      "sha256": "d754b7f55b4d271a717e502f1296c1bdd2bc31995c28aa61baa8f62743079d59"
+    },
+    {
+      "id": "ASAP-06",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_858/xml_score.musicxml",
+      "sha256": "aa2330ea2a70913748e8d80f629047b0fc663da15ac6d73e068445d940a1bb75"
+    },
+    {
+      "id": "ASAP-07",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_860/xml_score.musicxml",
+      "sha256": "0cc9f1406edf7b403f3a5c1e755d30ac0880fb138d7610b0fa7b3e111a6a5931"
+    },
+    {
+      "id": "ASAP-08",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_862/xml_score.musicxml",
+      "sha256": "5caa351c643f72f14a081fffb72100336e8b4d297ba61731e85db2026357f008"
+    },
+    {
+      "id": "ASAP-09",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_863/xml_score.musicxml",
+      "sha256": "e2857f584c44ceef6dae11723a93574d0d304ecfa9f09e4f6684d1b936e7133a"
+    },
+    {
+      "id": "ASAP-10",
+      "collection": "ASAP",
+      "input": "DATA/EXTERNAL_DATASETS/asap_v1_1/Bach/Fugue/bwv_864/xml_score.musicxml",
+      "sha256": "2b76599572cbe4a06a465fbd3bd35802f4af6370643bc1618af7ac80af47c394"
+    },
+    {
+      "id": "DCML-K279-1",
+      "collection": "DCML",
+      "input": "DATA/HARMONIA/staging/forge_processed/dcml-corpora-c38061d9/files/dcml-f8201f7d2ef2992c11294039/score.musicxml",
+      "sha256": "657f322ef1b0ee3f3e91fbf75c57f4e3cc6d3f94eee2a75490690224e489238e",
+      "upstream": "https://github.com/DCMLab/mozart_piano_sonatas/blob/ad4a9dfa3a08b70b8af637572640a3819c5878e2/MS3/K279-1.mscx",
+      "native_sha256": "4c62cf06d65cd76c5b600c1cb08da3c441d55a24046a8eef01af150737acf94f",
+      "upstream_commit": "ad4a9dfa3a08b70b8af637572640a3819c5878e2",
+      "license": "CC-BY-NC-SA-4.0",
+      "dcml_notes": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/notes/K279-1.notes.tsv",
+      "dcml_notes_sha256": "07a390c585dfa7b94d3fae19b3a9f10e9a2fa4bcf4a0c47a3a986bd2b49bf48f",
+      "dcml_harmonies": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/harmonies/K279-1.harmonies.tsv",
+      "dcml_harmonies_sha256": "fe50912d969fb810f314805d4da335b027cdcbae146e0edad1a55528208cb5cd"
+    },
+    {
+      "id": "DCML-K279-2",
+      "collection": "DCML",
+      "input": "DATA/HARMONIA/staging/forge_processed/dcml-corpora-c38061d9/files/dcml-9f73e657ee0394ec6c7e5b34/score.musicxml",
+      "sha256": "5c968364db4e47fd7b6a4a7d7b125b44dea924608b5a4a5922ccfdae6e3d8305",
+      "upstream": "https://github.com/DCMLab/mozart_piano_sonatas/blob/ad4a9dfa3a08b70b8af637572640a3819c5878e2/MS3/K279-2.mscx",
+      "native_sha256": "effa41cfe00ecbc7c8ccbc702afffb8dd24124ae95e48109e97a8f6147a89de6",
+      "upstream_commit": "ad4a9dfa3a08b70b8af637572640a3819c5878e2",
+      "license": "CC-BY-NC-SA-4.0",
+      "dcml_notes": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/notes/K279-2.notes.tsv",
+      "dcml_notes_sha256": "b65b1df7452a44cc63aa2e066a487e78fe75a8b428e1c148e6515553758e2a81",
+      "dcml_harmonies": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/harmonies/K279-2.harmonies.tsv",
+      "dcml_harmonies_sha256": "9fbcd0723e1a96fdaadda8acd0579e39bbca6e4c4c8bae5bf64bab6fc507eed5"
+    },
+    {
+      "id": "DCML-K279-3",
+      "collection": "DCML",
+      "input": "DATA/HARMONIA/staging/forge_processed/dcml-corpora-c38061d9/files/dcml-c0c4acc840b1cc3093a40643/score.musicxml",
+      "sha256": "1a28e0eddda423d913e5e4e9ecc952578258d48fb08c01b7ecfbc0abd3420507",
+      "upstream": "https://github.com/DCMLab/mozart_piano_sonatas/blob/ad4a9dfa3a08b70b8af637572640a3819c5878e2/MS3/K279-3.mscx",
+      "native_sha256": "05dd442d07fb56e1fc4e20eff87d32225f28dc8e6568825ceb9ad6b4d6b4dd39",
+      "upstream_commit": "ad4a9dfa3a08b70b8af637572640a3819c5878e2",
+      "license": "CC-BY-NC-SA-4.0",
+      "dcml_notes": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/notes/K279-3.notes.tsv",
+      "dcml_notes_sha256": "c230bb13d9daad4a764c091b06624a2502a49965f7e71f7e5d7c10647d091fee",
+      "dcml_harmonies": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/harmonies/K279-3.harmonies.tsv",
+      "dcml_harmonies_sha256": "b8c34dc0a42f332fb1fafc279dd225d4c9da94359c60187162cf30223657aac3"
+    },
+    {
+      "id": "DCML-K280-1",
+      "collection": "DCML",
+      "input": "DATA/HARMONIA/staging/forge_processed/dcml-corpora-c38061d9/files/dcml-08b6ab56e6a664c2f95c9ff4/score.musicxml",
+      "sha256": "1671941883d8c0d9aac83f713555c0f31fb7088d0faa8174e42619ae3e209b5a",
+      "upstream": "https://github.com/DCMLab/mozart_piano_sonatas/blob/ad4a9dfa3a08b70b8af637572640a3819c5878e2/MS3/K280-1.mscx",
+      "native_sha256": "790e5df29776813f83dae41c837773191f75e491c6d6b7a9c53d68ab5965dadc",
+      "upstream_commit": "ad4a9dfa3a08b70b8af637572640a3819c5878e2",
+      "license": "CC-BY-NC-SA-4.0",
+      "dcml_notes": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/notes/K280-1.notes.tsv",
+      "dcml_notes_sha256": "f7c65953ef47e13d42cd6ab5a05933790e45da40b131cdfe696b5f79ba7f7baf",
+      "dcml_harmonies": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/harmonies/K280-1.harmonies.tsv",
+      "dcml_harmonies_sha256": "d5d2d346bf5ef23090306dc47bf091964ddf8d5fb492857181d93439dfb82622"
+    },
+    {
+      "id": "DCML-K280-2",
+      "collection": "DCML",
+      "input": "DATA/HARMONIA/staging/forge_processed/dcml-corpora-c38061d9/files/dcml-3d6db42eb62aa580f325e6da/score.musicxml",
+      "sha256": "01a44129704ab68f2a5eb1e8831dbb063165f115ac7c6218775a345caa90f065",
+      "upstream": "https://github.com/DCMLab/mozart_piano_sonatas/blob/ad4a9dfa3a08b70b8af637572640a3819c5878e2/MS3/K280-2.mscx",
+      "native_sha256": "7bd4cd2fa97faea24b5cc318e54759408456b612bdf8d9e58e17bfa56258d7ea",
+      "upstream_commit": "ad4a9dfa3a08b70b8af637572640a3819c5878e2",
+      "license": "CC-BY-NC-SA-4.0",
+      "dcml_notes": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/notes/K280-2.notes.tsv",
+      "dcml_notes_sha256": "0a8a857500ac278c41bdc701bbd713302234fde6c463e523af28646b503eaac7",
+      "dcml_harmonies": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/harmonies/K280-2.harmonies.tsv",
+      "dcml_harmonies_sha256": "2d696ccd9c342ffc8740c4297be96870fa99d25b70db597643974ff07253c936"
+    },
+    {
+      "id": "DCML-K280-3",
+      "collection": "DCML",
+      "input": "DATA/HARMONIA/staging/forge_processed/dcml-corpora-c38061d9/files/dcml-2634513901805a33ef8c962f/score.musicxml",
+      "sha256": "dc67d645f5b09c99233260898041a27c13db15c379324abfa3c57237a0bfb559",
+      "upstream": "https://github.com/DCMLab/mozart_piano_sonatas/blob/ad4a9dfa3a08b70b8af637572640a3819c5878e2/MS3/K280-3.mscx",
+      "native_sha256": "a234fd5aa4aeab65266514eb835d4f27568f5d94dbc09908c6e4188281616bcf",
+      "upstream_commit": "ad4a9dfa3a08b70b8af637572640a3819c5878e2",
+      "license": "CC-BY-NC-SA-4.0",
+      "dcml_notes": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/notes/K280-3.notes.tsv",
+      "dcml_notes_sha256": "3c328c7d0716907dd7dbe05418c79e6ed36db4a2dfbe5a9d99ae6db13de65eca",
+      "dcml_harmonies": "SUITE/melody-crawl/runs/dcml-corpora/staging/c38061d9/repo/mozart_piano_sonatas/harmonies/K280-3.harmonies.tsv",
+      "dcml_harmonies_sha256": "116b5183f89956bb3569578ab62d1386fc9fd94807375a3d34071617f381b16a"
+    }
+  ]
+}

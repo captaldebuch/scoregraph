@@ -1,0 +1,88 @@
+# ScoreGraph: preservation-aware MusicXML score graphs for MELODY
+
+**Xavier Fresquet**  
+Sorbonne Abu Dhabi for Innovation and Research Institute (SAFIR)  
+ORCID: 0000-0001-8362-9485
+
+Technical report | 12 December 2026 | Software version 0.2.0
+
+## Abstract
+
+ScoreGraph is a standalone Python library developed within ANR MELODY for inspecting symbolic scores as typed graphs while retaining their MusicXML source. It imports MusicXML or compressed MXL, represents written events with rational timing, and exports unchanged XML exactly or applies validated pitch edits. Version 0.2 adds shared measure alignment, cross-staff voice continuity and explicit rejection of ambiguous structures. Twenty-six regression tests pass. A fixed convenience sample of 26 real editions yields 25 successful imports and exact unchanged XML returns; one quartet with differing part meters is rejected. For six DCML Mozart movements, all 8,366 non-grace note signatures agree with native tables and 1,276 harmony anchors are within measure bounds. These bounded findings support inspectable graph extraction; they do not establish complete notational equivalence or graph-native score generation.
+
+**Keywords:** MusicXML; score graphs; computational musicology; preservation; DCML; MELODY.
+
+## 1. Purpose and representation
+
+Computational musicology needs access to event relationships without discarding the edition that supports them. ScoreGraph separates a typed analytical projection from a source envelope. Nodes represent parts, measures, voices, metrical groups, notes, rests and shared onsets. Edges represent containment, succession, ties and overlap. Onsets and durations are exact rational strings in quarter-note units. Written pitches retain step, alteration and octave. Repeats are not unfolded, and transposing-instrument metadata is retained in XML rather than converted to sounding pitch. [1]
+
+The library uses only the Python standard library and runs offline. Its role within MELODY is a small, reusable score-inspection and constrained-editing component. It is separate from the programme's graph/style-transfer pilot and musicological reasoning experiment. No model training, style-transfer performance or automatic analysis quality is claimed. Integration into canonical Forge/HARMONIA ingestion remains a later contract and validation decision.
+
+## 2. Timing and preservation policy
+
+Version 0.1 accumulated measure durations independently per part and scoped voices by staff. Version 0.2 aligns equally labelled, equally numerous part measures on a common timeline, taking the maximum local duration for each corresponding bar. Implicit bars, short initial bars and short final bars use encoded extent; ordinary underfull interior bars retain nominal meter duration. Extensions and padding are reported. This policy does not infer a missing rest or reconstruct editorial intent. Different part meters, non-controlling bars and mismatched measure sequences are rejected. [2]
+
+A voice is now scoped by part and its MusicXML voice label, with staff retained on each event. This supports cross-staff succession, chords and contiguous ties. Independent overlapping events require distinct voice labels. Ties are connected only at matching times and pitches; edits to incomplete ties are refused. The MusicXML distinction between staff and voice motivates this separation. [3]
+
+<!-- pagebreak -->
+
+## 3. Materials and verification
+
+The supplied v0.1 archive's eight tests were reproduced before modification. Eighteen additional tests cover edition structure, legacy compatibility, metadata integrity and file/input protections. The resulting 26 tests use synthetic material with stated expected timings. The suite also checks consistent edits across ties and exact return of unchanged source bytes.
+
+The real-edition pilot freezes the first ten lexicographically sorted local MusicXML/MXL paths from OpenScore String Quartets, ten from ASAP, and six available DCML Mozart movement IDs (K279-1 to K280-3). The selection is convenient and deterministic, not statistically representative. Every attempted file remains in the result denominator. Graph extraction includes overlap edges and is followed by unchanged export. The published manifest identifies inputs by path and SHA-256; no external scores or annotations are redistributed. [4-6]
+
+DCML native revision ad4a9dfa3a08b70b8af637572640a3819c5878e2 supplies note and harmony tables. Existing Forge MusicXML derivatives are the import inputs; they were not regenerated for this run. An independent comparison counts the multiset of non-grace pitched-note signatures: ordered measure index, measure-relative onset, duration, staff and MIDI pitch. Native whole-note onset/duration fractions are multiplied by four. A separate coordinate check tests whether each harmony anchor lies inside its corresponding graph measure. These checks use the annotated collection without treating its analytical labels as predictions generated by ScoreGraph.
+
+## 4. Results and interpretation
+
+| Collection | Attempted | Import + exact XML | Native signature match |
+| --- | --- | --- | --- |
+| OpenScore quartets | 10 | 9 | Not measured |
+| ASAP | 10 | 10 | Not measured |
+| DCML Mozart | 6 | 6 | 6/6 |
+| Total | 26 | 25 | 6/6 comparisons |
+
+Table 1. One unsupported quartet remains in the denominator. The two rightmost columns measure different properties.
+
+The rejected OpenScore file contains different part meters. The importer refuses to silently assign it a common meter. Successful files can still report padded or extended bars; those diagnostics remain in the record and require edition review. All six DCML cases match their native note multisets: 8,366 signatures, zero missing and zero extra events. All 1,276 harmony anchors have valid measure indices and in-range offsets. The run used Python 3.14.7.
+
+Exact XML return follows from retaining the source envelope. It is therefore a preservation property, not an independent test of graph correctness. The DCML comparisons add external event-level checks, but the tables and exported scores share an upstream notation source. The signature omits pitch spelling, voice identity, ties and grace timing. Anchor bounds do not establish the correctness of a harmony label or its musical interpretation. Absolute timing across padded bars, repeat playback and engraving were not independently assessed.
+
+## 5. Editing and operational boundaries
+
+Export requires the original UTF-8 XML envelope and checks its SHA-256. Only pitches may change; altered rhythm, graph topology or diagnostics are rejected. Edited output is reserialized, may omit the external DOCTYPE and removes a changed note's explicit accidental for recalculation by notation software. It is not byte-identical. Version 0.1 graphs remain exportable using their original extraction semantics; migration goes through MusicXML.
+
+<!-- pagebreak -->
+
+## 6. Reproducibility and next steps
+
+The repository contains source, MIT-licensed synthetic fixtures, 26 tests, a pinned input manifest, corpus-check script and record-level results. The command below reruns the regression suite. Corpus replication additionally requires the exact locally held input files and native tables identified in the manifest. Graph envelopes and external corpus payloads are intentionally excluded from the software release.
+
+`python3 -m unittest discover -s tests -v`
+
+The CLI refuses existing output files unless replacement is explicitly requested, prevents input alias overwrites, and publishes completed writes. XML parsing rejects internal entities and does not fetch external DTDs. Limits bound XML size, event count and overlap edges. These controls are not a security certification or a substitute for OS resource limits when processing untrusted uploads.
+
+The next gate is a source-level review of padding and alignment diagnostics, followed by wider DCML coverage and independent parser/engraving checks of real pitch edits. A standalone writer requires a separate notation grammar for bar filling, divisions, ties, tuplets and accidentals. Arbitrary graph-native rhythm edits remain unsupported. Any subsequent research paper should distinguish byte preservation, event fidelity and interpretive validity, retaining failures rather than reporting only accepted editions.
+
+## Availability, authorship and acknowledgments
+
+Software and reproducibility materials: https://github.com/captaldebuch/scoregraph (version 0.2.0). Code and synthetic fixtures are MIT-licensed. This report is made available under CC BY 4.0. External score and annotation rights remain with their sources; the local DCML material is CC BY-NC-SA 4.0. No DCML score or annotation payload is included in this report or repository.
+
+This work was supported by the French National Research Agency (ANR) through the MELODY project (ANR-25-TSIA-0012). Institutional support is acknowledged from Sorbonne Université, Sorbonne University Abu Dhabi, the Sorbonne Center for Artificial Intelligence (SCAI), SAFIR, and the Institut de recherche en musicologie (IReMus, UMR 8223).
+
+Codex assisted with implementation, test execution, documentation and preparation of this report. The reported counts come from executed scripts. Scholarly interpretation and authorship remain the responsibility of the named author; this report does not claim independent peer review.
+
+## References
+
+[1] W3C Music Notation Community Group. MusicXML 4.0 specification. https://www.w3.org/2021/06/musicxml40/
+
+[2] W3C. The measure element (partwise), MusicXML 4.0. https://www.w3.org/2021/06/musicxml40/musicxml-reference/elements/measure-partwise/
+
+[3] W3C. Notation Basics in MusicXML; staff example. https://www.w3.org/2021/06/musicxml40/tutorial/notation-basics/
+
+[4] OpenScore. String Quartets score collection. https://github.com/OpenScore/StringQuartets
+
+[5] ASAP dataset. Aligned Scores and Performances. https://github.com/fosfrancesco/asap-dataset
+
+[6] Hentschel, J., Neuwirth, M., and Rohrmeier, M. (2021). The Annotated Mozart Sonatas: Score, Harmony, and Cadence. Transactions of the International Society for Music Information Retrieval, 4(1). https://doi.org/10.5334/tismir.63

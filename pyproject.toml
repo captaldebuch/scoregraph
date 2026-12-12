@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scoregraph"
+version = "0.2.0"
+description = "MusicXML to typed score graphs and back, with notation preservation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Xavier Fresquet"}]
+
+[project.urls]
+Repository = "https://github.com/captaldebuch/scoregraph"
+
+[project.scripts]
+scoregraph = "scoregraph.core:main"
+
+[tool.setuptools]
+packages = ["scoregraph"]

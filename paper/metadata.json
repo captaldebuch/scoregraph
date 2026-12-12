@@ -1,0 +1,30 @@
+{
+  "title": "ScoreGraph: preservation-aware MusicXML score graphs for MELODY",
+  "authors": [
+    {
+      "name": "Xavier Fresquet",
+      "orcid": "0000-0001-8362-9485",
+      "affiliation": "Sorbonne Abu Dhabi for Innovation and Research Institute"
+    }
+  ],
+  "type": "REPORT",
+  "language": "en",
+  "date": "2026-12-12",
+  "license": "CC-BY-4.0",
+  "funding": {
+    "project": "MELODY",
+    "grant": "ANR-25-TSIA-0012"
+  },
+  "software_version": "0.2.0",
+  "software_url": "https://github.com/captaldebuch/scoregraph",
+  "abstract": "ScoreGraph is a standalone Python library developed within ANR MELODY for inspecting symbolic scores as typed graphs while retaining their MusicXML source. It imports MusicXML or compressed MXL, represents written events with rational timing, and exports unchanged XML exactly or applies validated pitch edits. Version 0.2 adds shared measure alignment, cross-staff voice continuity and explicit rejection of ambiguous structures. Twenty-six regression tests pass. A fixed convenience sample of 26 real editions yields 25 successful imports and exact unchanged XML returns; one quartet with differing part meters is rejected. For six DCML Mozart movements, all 8,366 non-grace note signatures agree with native tables and 1,276 harmony anchors are within measure bounds. These bounded findings support inspectable graph extraction; they do not establish complete notational equivalence or graph-native score generation.",
+  "keywords": [
+    "MusicXML",
+    "score graphs",
+    "computational musicology",
+    "preservation",
+    "DCML",
+    "MELODY"
+  ],
+  "deposit_status": "prepared_not_submitted"
+}
