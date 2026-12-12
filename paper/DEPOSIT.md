@@ -1,7 +1,9 @@
 # HAL technical-report deposit
 
 Status (12 December 2026): manuscript and three-page PDF prepared and visually
-checked. No HAL submission receipt or identifier has been obtained yet.
+checked. The live HAL deposit route redirects to the CCSD login form; user sign-in
+is required. No file has been uploaded and no HAL submission receipt or identifier
+has been obtained. The public GitHub repository and CI checks are available.
 
 - Title: ScoreGraph: preservation-aware MusicXML score graphs for MELODY
 - Author: Xavier Fresquet; ORCID 0000-0001-8362-9485

@@ -26,5 +26,5 @@
     "DCML",
     "MELODY"
   ],
-  "deposit_status": "prepared_not_submitted"
+  "deposit_status": "awaiting_hal_sign_in_not_submitted"
 }
