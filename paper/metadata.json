@@ -26,5 +26,8 @@
     "DCML",
     "MELODY"
   ],
-  "deposit_status": "awaiting_hal_sign_in_not_submitted"
+  "deposit_status": "submitted_pending_moderation",
+  "hal_id": "hal-05906501v1",
+  "hal_url": "https://hal.science/hal-05906501",
+  "submitted_on": "2026-12-12"
 }

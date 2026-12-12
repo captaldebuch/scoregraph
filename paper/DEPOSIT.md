@@ -1,9 +1,13 @@
 # HAL technical-report deposit
 
-Status (12 December 2026): manuscript and three-page PDF prepared and visually
-checked. The live HAL deposit route redirects to the CCSD login form; user sign-in
-is required. No file has been uploaded and no HAL submission receipt or identifier
-has been obtained. The public GitHub repository and CI checks are available.
+Status (12 December 2026): submitted to HAL as **hal-05906501v1**. The account's
+“Mes dépôts” receipt shows **En modération**. This is a completed submission,
+not confirmation of public availability. The three-page PDF was deposited under
+CC BY 4.0 with the user's explicit agreement to HAL's terms.
+
+- HAL identifier: `hal-05906501v1`
+- Record URL: https://hal.science/hal-05906501 (public availability pending moderation)
+- Account receipt: https://hal.science/view/index/docid/5906501
 
 - Title: ScoreGraph: preservation-aware MusicXML score graphs for MELODY
 - Author: Xavier Fresquet; ORCID 0000-0001-8362-9485
@@ -17,9 +21,8 @@ has been obtained. The public GitHub repository and CI checks are available.
 - Related software: https://github.com/captaldebuch/scoregraph, version 0.2.0
 
 The software is MIT-licensed. This does not relicense external corpus material;
-only the report is intended for HAL deposit. Record the actual HAL receipt,
-identifier and moderation status here after submission. Do not equate an uploaded
-file or a saved form with final submission, or submission with public availability.
+only the report was deposited on HAL. Check the moderation outcome before
+claiming public availability.
 
 HAL requires a valid depositing account and report metadata including institution.
 See https://doc.hal.science/deposer/ and https://api.archives-ouvertes.fr/docs/sword.

@@ -127,7 +127,11 @@ DCML material in the local evaluation remains under its CC BY-NC-SA 4.0 terms.
 ## Project and citation
 
 Repository: <https://github.com/captaldebuch/scoregraph>. Citation metadata is in
-[CITATION.cff](CITATION.cff). For a bug report, provide a minimal synthetic example,
+[CITATION.cff](CITATION.cff). The [MELODY technical report](paper/technical-report.md) was submitted
+to HAL as [hal-05906501v1](https://hal.science/hal-05906501) on 12 December 2026
+and is awaiting moderation. See [deposit status](paper/DEPOSIT.md).
+
+For a bug report, provide a minimal synthetic example,
 expected timing and version; do not attach restricted editions or credentials.
 
 This work was supported by the French National Research Agency (ANR) through
